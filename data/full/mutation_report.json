@@ -1,0 +1,22 @@
+{
+ "drop_door": {
+  "caught": 60,
+  "total": 60,
+  "rate": 1.0
+ },
+ "add_door": {
+  "caught": 60,
+  "total": 60,
+  "rate": 1.0
+ },
+ "drop_exit": {
+  "caught": 60,
+  "total": 60,
+  "rate": 1.0
+ },
+ "flip_answer_key": {
+  "caught": 60,
+  "total": 60,
+  "rate": 1.0
+ }
+}
