@@ -1,0 +1,17 @@
+task_id,qtype,size,style,clutter,human_answer_as_entered,human_answer_corrected,key,agree_as_entered,agree_corrected,note
+img_0028_q1,Q1_count_exits,4,clean,high,2,2,2,True,True,
+img_0035_q1,Q1_count_exits,4,clean,high,3,3,3,True,True,
+img_0090_q1,Q1_count_exits,6,noisy,high,3,3,3,True,True,
+img_0032_q1,Q1_count_exits,4,clean,none,3,3,3,True,True,
+img_0069_q1,Q1_count_exits,5,noisy,none,9,1,1,False,True,"annotator reported a typing error (typed 9, meant 1); correction made AFTER the key was shown"
+img_0005_q1,Q1_count_exits,3,clean,high,3,3,3,True,True,
+img_0038_q1,Q1_count_exits,4,noisy,none,2,2,2,True,True,
+img_0059_q1,Q1_count_exits,5,clean,high,2,2,2,True,True,
+img_0051_q1,Q1_count_exits,5,clean,none,2,2,2,True,True,
+img_0074_q2,Q2_count_doorways,6,clean,none,1,1,1,True,True,
+img_0079_q2,Q2_count_doorways,6,clean,none,3,3,3,True,True,
+img_0007_q2,Q2_count_doorways,3,clean,none,2,2,2,True,True,
+img_0075_q2,Q2_count_doorways,6,clean,none,4,4,4,True,True,
+img_0028_q2,Q2_count_doorways,4,clean,high,1,1,1,True,True,
+img_0052_q2,Q2_count_doorways,5,clean,high,1,1,1,True,True,
+img_0024_q2,Q2_count_doorways,3,noisy,high,1,1,1,True,True,

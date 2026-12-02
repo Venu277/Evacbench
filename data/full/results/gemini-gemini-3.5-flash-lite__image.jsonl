@@ -1,0 +1,384 @@
+{"task_id": "img_0001_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 4.02, "error": null}
+{"task_id": "img_0001_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 1.04, "error": null}
+{"task_id": "img_0001_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 1.49, "error": null}
+{"task_id": "img_0001_q4", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 1.59, "error": null}
+{"task_id": "img_0002_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.84, "error": null}
+{"task_id": "img_0002_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 2.15, "error": null}
+{"task_id": "img_0002_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 1.82, "error": null}
+{"task_id": "img_0002_q4", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 1.46, "error": null}
+{"task_id": "img_0003_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 2.18, "error": null}
+{"task_id": "img_0003_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.93, "error": null}
+{"task_id": "img_0003_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 2.65, "error": null}
+{"task_id": "img_0003_q4", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.01, "error": null}
+{"task_id": "img_0004_q1", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 1.28, "error": null}
+{"task_id": "img_0004_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 1.15, "error": null}
+{"task_id": "img_0004_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 1.42, "error": null}
+{"task_id": "img_0004_q4", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 0.89, "error": null}
+{"task_id": "img_0005_q1", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 2.0, "error": null}
+{"task_id": "img_0005_q2", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": false, "latency_s": 2.51, "error": null}
+{"task_id": "img_0005_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 15.59, "error": null}
+{"task_id": "img_0005_q4", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.98, "error": null}
+{"task_id": "img_0006_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.84, "error": null}
+{"task_id": "img_0006_q2", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": false, "latency_s": 15.88, "error": null}
+{"task_id": "img_0006_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 1.37, "error": null}
+{"task_id": "img_0006_q4", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 17.17, "error": null}
+{"task_id": "img_0007_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 17.0, "error": null}
+{"task_id": "img_0007_q2", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": false, "latency_s": 2.17, "error": null}
+{"task_id": "img_0007_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 0.9, "error": null}
+{"task_id": "img_0007_q4", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": false, "latency_s": 0.96, "error": null}
+{"task_id": "img_0008_q1", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 1.37, "error": null}
+{"task_id": "img_0008_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 1.26, "error": null}
+{"task_id": "img_0008_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 1.16, "error": null}
+{"task_id": "img_0008_q4", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 1.3, "error": null}
+{"task_id": "img_0009_q1", "raw": "", "pred": null, "correct": false, "latency_s": 31.13, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0009_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 1.3, "error": null}
+{"task_id": "img_0009_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 0.72, "error": null}
+{"task_id": "img_0009_q4", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 1.2, "error": null}
+{"task_id": "img_0010_q1", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 2.01, "error": null}
+{"task_id": "img_0010_q2", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": false, "latency_s": 2.6, "error": null}
+{"task_id": "img_0010_q3", "raw": "", "pred": null, "correct": false, "latency_s": 31.2, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0010_q4", "raw": "", "pred": null, "correct": false, "latency_s": 31.25, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0011_q1", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 1.73, "error": null}
+{"task_id": "img_0011_q2", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 15.88, "error": null}
+{"task_id": "img_0011_q3", "raw": "", "pred": null, "correct": false, "latency_s": 31.25, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0011_q4", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 32.43, "error": null}
+{"task_id": "img_0012_q1", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 9.45, "error": null}
+{"task_id": "img_0012_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 32.57, "error": null}
+{"task_id": "img_0012_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 17.2, "error": null}
+{"task_id": "img_0012_q4", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 3.66, "error": null}
+{"task_id": "img_0013_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 2.65, "error": null}
+{"task_id": "img_0013_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.86, "error": null}
+{"task_id": "img_0013_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 1.21, "error": null}
+{"task_id": "img_0013_q4", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 0.99, "error": null}
+{"task_id": "img_0014_q1", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 3.08, "error": null}
+{"task_id": "img_0014_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 2.43, "error": null}
+{"task_id": "img_0014_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 2.86, "error": null}
+{"task_id": "img_0014_q4", "raw": "```json\n{\"answer\": 4}\n```", "pred": 4, "correct": false, "latency_s": 1.31, "error": null}
+{"task_id": "img_0015_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 2.63, "error": null}
+{"task_id": "img_0015_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 3.09, "error": null}
+{"task_id": "img_0015_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 1.3, "error": null}
+{"task_id": "img_0015_q4", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 2.25, "error": null}
+{"task_id": "img_0016_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.75, "error": null}
+{"task_id": "img_0016_q2", "raw": "", "pred": null, "correct": false, "latency_s": 31.97, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0016_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 7.73, "error": null}
+{"task_id": "img_0016_q4", "raw": "", "pred": null, "correct": false, "latency_s": 31.67, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0017_q1", "raw": "", "pred": null, "correct": false, "latency_s": 31.98, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0017_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 2.1, "error": null}
+{"task_id": "img_0017_q3", "raw": "", "pred": null, "correct": false, "latency_s": 32.03, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0017_q4", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": false, "latency_s": 16.69, "error": null}
+{"task_id": "img_0018_q1", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 16.57, "error": null}
+{"task_id": "img_0018_q2", "raw": "", "pred": null, "correct": false, "latency_s": 32.2, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0018_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 8.26, "error": null}
+{"task_id": "img_0018_q4", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 1.38, "error": null}
+{"task_id": "img_0019_q1", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 1.39, "error": null}
+{"task_id": "img_0019_q2", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 2.59, "error": null}
+{"task_id": "img_0019_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 3.58, "error": null}
+{"task_id": "img_0019_q4", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 1.51, "error": null}
+{"task_id": "img_0020_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.71, "error": null}
+{"task_id": "img_0020_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 1.51, "error": null}
+{"task_id": "img_0020_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 1.28, "error": null}
+{"task_id": "img_0020_q4", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 1.08, "error": null}
+{"task_id": "img_0021_q1", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 1.51, "error": null}
+{"task_id": "img_0021_q2", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": false, "latency_s": 1.25, "error": null}
+{"task_id": "img_0021_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 1.08, "error": null}
+{"task_id": "img_0021_q4", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 1.56, "error": null}
+{"task_id": "img_0022_q1", "raw": "", "pred": null, "correct": false, "latency_s": 32.42, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0022_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 2.62, "error": null}
+{"task_id": "img_0022_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 2.26, "error": null}
+{"task_id": "img_0022_q4", "raw": "", "pred": null, "correct": false, "latency_s": 31.63, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0023_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 4.36, "error": null}
+{"task_id": "img_0023_q2", "raw": "", "pred": null, "correct": false, "latency_s": 31.77, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0023_q3", "raw": "", "pred": null, "correct": false, "latency_s": 31.94, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0023_q4", "raw": "", "pred": null, "correct": false, "latency_s": 31.75, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0024_q1", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 17.03, "error": null}
+{"task_id": "img_0024_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 16.0, "error": null}
+{"task_id": "img_0024_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 16.09, "error": null}
+{"task_id": "img_0024_q4", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 2.45, "error": null}
+{"task_id": "img_0025_q1", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 2.08, "error": null}
+{"task_id": "img_0025_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 1.04, "error": null}
+{"task_id": "img_0025_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 3.04, "error": null}
+{"task_id": "img_0025_q4", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 1.15, "error": null}
+{"task_id": "img_0026_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.79, "error": null}
+{"task_id": "img_0026_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 2.64, "error": null}
+{"task_id": "img_0026_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 1.14, "error": null}
+{"task_id": "img_0026_q4", "raw": "```json\n{\"answer\": 4}\n```", "pred": 4, "correct": false, "latency_s": 1.13, "error": null}
+{"task_id": "img_0027_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 2.25, "error": null}
+{"task_id": "img_0027_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 1.72, "error": null}
+{"task_id": "img_0027_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 3.53, "error": null}
+{"task_id": "img_0027_q4", "raw": "```json\n{\"answer\": 4}\n```", "pred": 4, "correct": false, "latency_s": 1.32, "error": null}
+{"task_id": "img_0028_q1", "raw": "", "pred": null, "correct": false, "latency_s": 31.53, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0028_q2", "raw": "", "pred": null, "correct": false, "latency_s": 31.68, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0028_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 1.4, "error": null}
+{"task_id": "img_0028_q4", "raw": "", "pred": null, "correct": false, "latency_s": 31.09, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0029_q1", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 1.41, "error": null}
+{"task_id": "img_0029_q2", "raw": "", "pred": null, "correct": false, "latency_s": 31.48, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0029_q3", "raw": "", "pred": null, "correct": false, "latency_s": 31.12, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0029_q4", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 16.05, "error": null}
+{"task_id": "img_0030_q1", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 17.17, "error": null}
+{"task_id": "img_0030_q2", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": false, "latency_s": 15.83, "error": null}
+{"task_id": "img_0030_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 1.02, "error": null}
+{"task_id": "img_0030_q4", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 4.11, "error": null}
+{"task_id": "img_0031_q1", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 2.47, "error": null}
+{"task_id": "img_0031_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 1.08, "error": null}
+{"task_id": "img_0031_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 1.26, "error": null}
+{"task_id": "img_0031_q4", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": false, "latency_s": 1.24, "error": null}
+{"task_id": "img_0032_q1", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 1.43, "error": null}
+{"task_id": "img_0032_q2", "raw": "```json\n{\"answer\": 4}\n```", "pred": 4, "correct": false, "latency_s": 1.33, "error": null}
+{"task_id": "img_0032_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 1.3, "error": null}
+{"task_id": "img_0032_q4", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 1.12, "error": null}
+{"task_id": "img_0033_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 2.45, "error": null}
+{"task_id": "img_0033_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 2.45, "error": null}
+{"task_id": "img_0033_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 5.12, "error": null}
+{"task_id": "img_0033_q4", "raw": "", "pred": null, "correct": false, "latency_s": 31.29, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0034_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.74, "error": null}
+{"task_id": "img_0034_q2", "raw": "", "pred": null, "correct": false, "latency_s": 31.32, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0034_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 1.2, "error": null}
+{"task_id": "img_0034_q4", "raw": "", "pred": null, "correct": false, "latency_s": 31.73, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0035_q1", "raw": "", "pred": null, "correct": false, "latency_s": 30.94, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0035_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 32.61, "error": null}
+{"task_id": "img_0035_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 32.45, "error": null}
+{"task_id": "img_0035_q4", "raw": "```json\n{\"answer\": 4}\n```", "pred": 4, "correct": false, "latency_s": 32.17, "error": null}
+{"task_id": "img_0036_q1", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 16.75, "error": null}
+{"task_id": "img_0036_q2", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 1.01, "error": null}
+{"task_id": "img_0036_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 1.14, "error": null}
+{"task_id": "img_0036_q4", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 2.5, "error": null}
+{"task_id": "img_0037_q1", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 2.1, "error": null}
+{"task_id": "img_0037_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.35, "error": null}
+{"task_id": "img_0037_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 1.2, "error": null}
+{"task_id": "img_0037_q4", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 1.27, "error": null}
+{"task_id": "img_0038_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.92, "error": null}
+{"task_id": "img_0038_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 5.76, "error": null}
+{"task_id": "img_0038_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 1.36, "error": null}
+{"task_id": "img_0038_q4", "raw": "```json\n{\"answer\": 5}\n```", "pred": 5, "correct": false, "latency_s": 1.11, "error": null}
+{"task_id": "img_0039_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.65, "error": null}
+{"task_id": "img_0039_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.93, "error": null}
+{"task_id": "img_0039_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 1.63, "error": null}
+{"task_id": "img_0039_q4", "raw": "", "pred": null, "correct": false, "latency_s": 32.11, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0040_q1", "raw": "", "pred": null, "correct": false, "latency_s": 32.03, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0040_q2", "raw": "", "pred": null, "correct": false, "latency_s": 32.01, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0040_q3", "raw": "", "pred": null, "correct": false, "latency_s": 32.78, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0040_q4", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 17.23, "error": null}
+{"task_id": "img_0041_q1", "raw": "", "pred": null, "correct": false, "latency_s": 32.69, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0041_q2", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 18.17, "error": null}
+{"task_id": "img_0041_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 17.18, "error": null}
+{"task_id": "img_0041_q4", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.94, "error": null}
+{"task_id": "img_0042_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 2.21, "error": null}
+{"task_id": "img_0042_q2", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": false, "latency_s": 1.75, "error": null}
+{"task_id": "img_0042_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 1.58, "error": null}
+{"task_id": "img_0042_q4", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 0.85, "error": null}
+{"task_id": "img_0043_q1", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 2.24, "error": null}
+{"task_id": "img_0043_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 1.7, "error": null}
+{"task_id": "img_0043_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 1.44, "error": null}
+{"task_id": "img_0043_q4", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 3.37, "error": null}
+{"task_id": "img_0044_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.95, "error": null}
+{"task_id": "img_0044_q2", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": false, "latency_s": 1.94, "error": null}
+{"task_id": "img_0044_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 1.36, "error": null}
+{"task_id": "img_0044_q4", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.41, "error": null}
+{"task_id": "img_0045_q1", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 2.58, "error": null}
+{"task_id": "img_0045_q2", "raw": "", "pred": null, "correct": false, "latency_s": 32.06, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0045_q3", "raw": "", "pred": null, "correct": false, "latency_s": 31.81, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0045_q4", "raw": "", "pred": null, "correct": false, "latency_s": 31.84, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0046_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.72, "error": null}
+{"task_id": "img_0046_q2", "raw": "", "pred": null, "correct": false, "latency_s": 32.33, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0046_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 16.42, "error": null}
+{"task_id": "img_0046_q4", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": false, "latency_s": 16.55, "error": null}
+{"task_id": "img_0047_q1", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 16.51, "error": null}
+{"task_id": "img_0047_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 4.1, "error": null}
+{"task_id": "img_0047_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 1.17, "error": null}
+{"task_id": "img_0047_q4", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": false, "latency_s": 1.57, "error": null}
+{"task_id": "img_0048_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 2.61, "error": null}
+{"task_id": "img_0048_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 4.08, "error": null}
+{"task_id": "img_0048_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 1.13, "error": null}
+{"task_id": "img_0048_q4", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 3.89, "error": null}
+{"task_id": "img_0049_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 2.14, "error": null}
+{"task_id": "img_0049_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 1.45, "error": null}
+{"task_id": "img_0049_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 0.75, "error": null}
+{"task_id": "img_0049_q4", "raw": "```json\n{\"answer\": 4}\n```", "pred": 4, "correct": false, "latency_s": 1.29, "error": null}
+{"task_id": "img_0050_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.62, "error": null}
+{"task_id": "img_0050_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 1.29, "error": null}
+{"task_id": "img_0050_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 1.45, "error": null}
+{"task_id": "img_0050_q4", "raw": "", "pred": null, "correct": false, "latency_s": 31.18, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0051_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 3.11, "error": null}
+{"task_id": "img_0051_q2", "raw": "", "pred": null, "correct": false, "latency_s": 31.52, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0051_q3", "raw": "", "pred": null, "correct": false, "latency_s": 31.04, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0051_q4", "raw": "", "pred": null, "correct": false, "latency_s": 31.09, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0052_q1", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 32.79, "error": null}
+{"task_id": "img_0052_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 32.23, "error": null}
+{"task_id": "img_0052_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 31.75, "error": null}
+{"task_id": "img_0052_q4", "raw": "```json\n{\"answer\": 4}\n```", "pred": 4, "correct": false, "latency_s": 32.75, "error": null}
+{"task_id": "img_0053_q1", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 2.18, "error": null}
+{"task_id": "img_0053_q2", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 2.39, "error": null}
+{"task_id": "img_0053_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 2.06, "error": null}
+{"task_id": "img_0053_q4", "raw": "```json\n{\"answer\": 5}\n```", "pred": 5, "correct": false, "latency_s": 0.79, "error": null}
+{"task_id": "img_0054_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.98, "error": null}
+{"task_id": "img_0054_q2", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": false, "latency_s": 2.51, "error": null}
+{"task_id": "img_0054_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 2.31, "error": null}
+{"task_id": "img_0054_q4", "raw": "```json\n{\"answer\": 4}\n```", "pred": 4, "correct": false, "latency_s": 1.06, "error": null}
+{"task_id": "img_0055_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.73, "error": null}
+{"task_id": "img_0055_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 4.2, "error": null}
+{"task_id": "img_0055_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 0.99, "error": null}
+{"task_id": "img_0055_q4", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": false, "latency_s": 1.47, "error": null}
+{"task_id": "img_0056_q1", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 1.75, "error": null}
+{"task_id": "img_0056_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 2.06, "error": null}
+{"task_id": "img_0056_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 1.29, "error": null}
+{"task_id": "img_0056_q4", "raw": "", "pred": null, "correct": false, "latency_s": 31.27, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0057_q1", "raw": "", "pred": null, "correct": false, "latency_s": 31.12, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0057_q2", "raw": "", "pred": null, "correct": false, "latency_s": 30.98, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0057_q3", "raw": "", "pred": null, "correct": false, "latency_s": 31.71, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0057_q4", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 8.12, "error": null}
+{"task_id": "img_0058_q1", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 7.94, "error": null}
+{"task_id": "img_0058_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 16.12, "error": null}
+{"task_id": "img_0058_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 7.63, "error": null}
+{"task_id": "img_0058_q4", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 2.0, "error": null}
+{"task_id": "img_0059_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.45, "error": null}
+{"task_id": "img_0059_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 0.99, "error": null}
+{"task_id": "img_0059_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 1.01, "error": null}
+{"task_id": "img_0059_q4", "raw": "```json\n{\"answer\": 5}\n```", "pred": 5, "correct": false, "latency_s": 0.8, "error": null}
+{"task_id": "img_0060_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.79, "error": null}
+{"task_id": "img_0060_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 3.18, "error": null}
+{"task_id": "img_0060_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 3.33, "error": null}
+{"task_id": "img_0060_q4", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 1.55, "error": null}
+{"task_id": "img_0061_q1", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 2.85, "error": null}
+{"task_id": "img_0061_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 2.63, "error": null}
+{"task_id": "img_0061_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 2.25, "error": null}
+{"task_id": "img_0061_q4", "raw": "", "pred": null, "correct": false, "latency_s": 32.46, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0062_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 2.05, "error": null}
+{"task_id": "img_0062_q2", "raw": "", "pred": null, "correct": false, "latency_s": 32.21, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0062_q3", "raw": "", "pred": null, "correct": false, "latency_s": 32.07, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0062_q4", "raw": "```json\n{\"answer\": 4}\n```", "pred": 4, "correct": false, "latency_s": 1.19, "error": null}
+{"task_id": "img_0063_q1", "raw": "", "pred": null, "correct": false, "latency_s": 32.09, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0063_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 35.57, "error": null}
+{"task_id": "img_0063_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 34.03, "error": null}
+{"task_id": "img_0063_q4", "raw": "```json\n{\"answer\": 4}\n```", "pred": 4, "correct": false, "latency_s": 34.05, "error": null}
+{"task_id": "img_0064_q1", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 17.72, "error": null}
+{"task_id": "img_0064_q2", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": false, "latency_s": 3.67, "error": null}
+{"task_id": "img_0064_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 1.55, "error": null}
+{"task_id": "img_0064_q4", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": false, "latency_s": 1.64, "error": null}
+{"task_id": "img_0065_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 2.98, "error": null}
+{"task_id": "img_0065_q2", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 1.26, "error": null}
+{"task_id": "img_0065_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 1.91, "error": null}
+{"task_id": "img_0065_q4", "raw": "```json\n{\"answer\": 5}\n```", "pred": 5, "correct": false, "latency_s": 7.79, "error": null}
+{"task_id": "img_0066_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.57, "error": null}
+{"task_id": "img_0066_q2", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 1.35, "error": null}
+{"task_id": "img_0066_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 1.84, "error": null}
+{"task_id": "img_0066_q4", "raw": "```json\n{\"answer\": 4}\n```", "pred": 4, "correct": false, "latency_s": 2.48, "error": null}
+{"task_id": "img_0067_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 4.59, "error": null}
+{"task_id": "img_0067_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 8.2, "error": null}
+{"task_id": "img_0067_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 2.36, "error": null}
+{"task_id": "img_0067_q4", "raw": "", "pred": null, "correct": false, "latency_s": 32.01, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0068_q1", "raw": "", "pred": null, "correct": false, "latency_s": 32.12, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0068_q2", "raw": "", "pred": null, "correct": false, "latency_s": 32.24, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0068_q3", "raw": "", "pred": null, "correct": false, "latency_s": 32.51, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0068_q4", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 9.52, "error": null}
+{"task_id": "img_0069_q1", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 8.43, "error": null}
+{"task_id": "img_0069_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 8.16, "error": null}
+{"task_id": "img_0069_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 1.62, "error": null}
+{"task_id": "img_0069_q4", "raw": "```json\n{\"answer\": 4}\n```", "pred": 4, "correct": true, "latency_s": 1.29, "error": null}
+{"task_id": "img_0070_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 2.39, "error": null}
+{"task_id": "img_0070_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 3.8, "error": null}
+{"task_id": "img_0070_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 4.09, "error": null}
+{"task_id": "img_0070_q4", "raw": "```json\n{\"answer\": 5}\n```", "pred": 5, "correct": false, "latency_s": 2.11, "error": null}
+{"task_id": "img_0071_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 3.44, "error": null}
+{"task_id": "img_0071_q2", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": false, "latency_s": 1.84, "error": null}
+{"task_id": "img_0071_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 1.82, "error": null}
+{"task_id": "img_0071_q4", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 1.13, "error": null}
+{"task_id": "img_0072_q1", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 3.3, "error": null}
+{"task_id": "img_0072_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 2.28, "error": null}
+{"task_id": "img_0072_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 2.11, "error": null}
+{"task_id": "img_0072_q4", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 2.87, "error": null}
+{"task_id": "img_0073_q1", "raw": "", "pred": null, "correct": false, "latency_s": 31.25, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0073_q2", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": false, "latency_s": 4.48, "error": null}
+{"task_id": "img_0073_q3", "raw": "", "pred": null, "correct": false, "latency_s": 30.91, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0073_q4", "raw": "", "pred": null, "correct": false, "latency_s": 31.53, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0074_q1", "raw": "", "pred": null, "correct": false, "latency_s": 31.53, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0074_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 33.06, "error": null}
+{"task_id": "img_0074_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 34.06, "error": null}
+{"task_id": "img_0074_q4", "raw": "```json\n{\"answer\": 4}\n```", "pred": 4, "correct": true, "latency_s": 32.05, "error": null}
+{"task_id": "img_0075_q1", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 32.18, "error": null}
+{"task_id": "img_0075_q2", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": false, "latency_s": 2.17, "error": null}
+{"task_id": "img_0075_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 1.64, "error": null}
+{"task_id": "img_0075_q4", "raw": "```json\n{\"answer\": 4}\n```", "pred": 4, "correct": false, "latency_s": 1.04, "error": null}
+{"task_id": "img_0076_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 2.1, "error": null}
+{"task_id": "img_0076_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 1.85, "error": null}
+{"task_id": "img_0076_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 2.64, "error": null}
+{"task_id": "img_0076_q4", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 2.45, "error": null}
+{"task_id": "img_0077_q1", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 1.94, "error": null}
+{"task_id": "img_0077_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 1.21, "error": null}
+{"task_id": "img_0077_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 1.04, "error": null}
+{"task_id": "img_0077_q4", "raw": "```json\n{\"answer\": 5}\n```", "pred": 5, "correct": false, "latency_s": 1.25, "error": null}
+{"task_id": "img_0078_q1", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 2.55, "error": null}
+{"task_id": "img_0078_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 3.01, "error": null}
+{"task_id": "img_0078_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 3.19, "error": null}
+{"task_id": "img_0078_q4", "raw": "", "pred": null, "correct": false, "latency_s": 31.31, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0079_q1", "raw": "", "pred": null, "correct": false, "latency_s": 31.22, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0079_q2", "raw": "", "pred": null, "correct": false, "latency_s": 31.47, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0079_q3", "raw": "", "pred": null, "correct": false, "latency_s": 31.33, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0079_q4", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": false, "latency_s": 16.23, "error": null}
+{"task_id": "img_0080_q1", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 8.1, "error": null}
+{"task_id": "img_0080_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 7.71, "error": null}
+{"task_id": "img_0080_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 7.34, "error": null}
+{"task_id": "img_0080_q4", "raw": "```json\n{\"answer\": 4}\n```", "pred": 4, "correct": false, "latency_s": 3.31, "error": null}
+{"task_id": "img_0081_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 3.18, "error": null}
+{"task_id": "img_0081_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 1.93, "error": null}
+{"task_id": "img_0081_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 1.08, "error": null}
+{"task_id": "img_0081_q4", "raw": "```json\n{\"answer\": 12}\n```", "pred": 12, "correct": false, "latency_s": 1.1, "error": null}
+{"task_id": "img_0082_q1", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 1.83, "error": null}
+{"task_id": "img_0082_q2", "raw": "```json\n{\"answer\": 4}\n```", "pred": 4, "correct": false, "latency_s": 1.82, "error": null}
+{"task_id": "img_0082_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 1.64, "error": null}
+{"task_id": "img_0082_q4", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 1.04, "error": null}
+{"task_id": "img_0083_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.33, "error": null}
+{"task_id": "img_0083_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 0.8, "error": null}
+{"task_id": "img_0083_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 1.26, "error": null}
+{"task_id": "img_0083_q4", "raw": "```json\n{\"answer\": 4}\n```", "pred": 4, "correct": false, "latency_s": 1.11, "error": null}
+{"task_id": "img_0084_q1", "raw": "", "pred": null, "correct": false, "latency_s": 31.26, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0084_q2", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 3.4, "error": null}
+{"task_id": "img_0084_q3", "raw": "", "pred": null, "correct": false, "latency_s": 31.65, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0084_q4", "raw": "", "pred": null, "correct": false, "latency_s": 31.52, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0085_q1", "raw": "", "pred": null, "correct": false, "latency_s": 31.96, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0085_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 34.17, "error": null}
+{"task_id": "img_0085_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 38.53, "error": null}
+{"task_id": "img_0085_q4", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": false, "latency_s": 34.32, "error": null}
+{"task_id": "img_0086_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 34.82, "error": null}
+{"task_id": "img_0086_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 2.56, "error": null}
+{"task_id": "img_0086_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 1.4, "error": null}
+{"task_id": "img_0086_q4", "raw": "```json\n{\"answer\": 7}\n```", "pred": 7, "correct": false, "latency_s": 1.75, "error": null}
+{"task_id": "img_0087_q1", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 2.23, "error": null}
+{"task_id": "img_0087_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 1.93, "error": null}
+{"task_id": "img_0087_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 1.31, "error": null}
+{"task_id": "img_0087_q4", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": false, "latency_s": 1.62, "error": null}
+{"task_id": "img_0088_q1", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 2.13, "error": null}
+{"task_id": "img_0088_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.4, "error": null}
+{"task_id": "img_0088_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 1.44, "error": null}
+{"task_id": "img_0088_q4", "raw": "```json\n{\"answer\": 4}\n```", "pred": 4, "correct": false, "latency_s": 1.67, "error": null}
+{"task_id": "img_0089_q1", "raw": "", "pred": null, "correct": false, "latency_s": 32.47, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0089_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 2.66, "error": null}
+{"task_id": "img_0089_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 8.8, "error": null}
+{"task_id": "img_0089_q4", "raw": "```json\n{\"answer\": 5}\n```", "pred": 5, "correct": false, "latency_s": 1.45, "error": null}
+{"task_id": "img_0090_q1", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 2.77, "error": null}
+{"task_id": "img_0090_q2", "raw": "", "pred": null, "correct": false, "latency_s": 32.02, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0090_q3", "raw": "", "pred": null, "correct": false, "latency_s": 32.1, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0090_q4", "raw": "```json\n{\"answer\": 4}\n```", "pred": 4, "correct": false, "latency_s": 38.14, "error": null}
+{"task_id": "img_0091_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 18.21, "error": null}
+{"task_id": "img_0091_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": false, "latency_s": 4.68, "error": null}
+{"task_id": "img_0091_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 4.74, "error": null}
+{"task_id": "img_0091_q4", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.99, "error": null}
+{"task_id": "img_0092_q1", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 1.69, "error": null}
+{"task_id": "img_0092_q2", "raw": "```json\n{\"answer\": 4}\n```", "pred": 4, "correct": true, "latency_s": 1.61, "error": null}
+{"task_id": "img_0092_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 3.48, "error": null}
+{"task_id": "img_0092_q4", "raw": "```json\n{\"answer\": 1}\n```", "pred": 1, "correct": true, "latency_s": 1.5, "error": null}
+{"task_id": "img_0093_q1", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 2.62, "error": null}
+{"task_id": "img_0093_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.23, "error": null}
+{"task_id": "img_0093_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 1.34, "error": null}
+{"task_id": "img_0093_q4", "raw": "```json\n{\"answer\": 5}\n```", "pred": 5, "correct": false, "latency_s": 1.46, "error": null}
+{"task_id": "img_0094_q1", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 1.54, "error": null}
+{"task_id": "img_0094_q2", "raw": "```json\n{\"answer\": 4}\n```", "pred": 4, "correct": false, "latency_s": 1.2, "error": null}
+{"task_id": "img_0094_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": false, "latency_s": 1.1, "error": null}
+{"task_id": "img_0094_q4", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": true, "latency_s": 1.33, "error": null}
+{"task_id": "img_0095_q1", "raw": "", "pred": null, "correct": false, "latency_s": 32.67, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0095_q2", "raw": "```json\n{\"answer\": 2}\n```", "pred": 2, "correct": true, "latency_s": 2.14, "error": null}
+{"task_id": "img_0095_q3", "raw": "", "pred": null, "correct": false, "latency_s": 32.02, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0095_q4", "raw": "", "pred": null, "correct": false, "latency_s": 32.12, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0096_q1", "raw": "", "pred": null, "correct": false, "latency_s": 32.25, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0096_q2", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": false, "latency_s": 3.63, "error": null}
+{"task_id": "img_0096_q3", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 17.18, "error": null}
+{"task_id": "img_0096_q4", "raw": "```json\n{\"answer\": 3}\n```", "pred": 3, "correct": false, "latency_s": 16.82, "error": null}
