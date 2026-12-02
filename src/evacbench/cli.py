@@ -55,7 +55,7 @@ def cmd_stats(a):
 
 def cmd_evaluate(a):
     for cond in a.conditions.split(","):
-        _evaluate.run(Path(a.data), a.model, condition=cond, limit=a.limit, workers=a.workers)
+        _evaluate.run(Path(a.data), a.model, condition=cond, limit=a.limit, workers=a.workers, sample=a.sample)
 
 
 def cmd_analyze(a):
@@ -94,6 +94,7 @@ def main(argv=None):
     e.add_argument("--data", required=True); e.add_argument("--model", required=True)
     e.add_argument("--conditions", default="image", help="comma list of: image,blank,shuffled")
     e.add_argument("--limit", type=int, default=None); e.add_argument("--workers", type=int, default=4)
+    e.add_argument("--sample", type=int, default=None, help="random subset of N tasks (good for control conditions)")
     e.set_defaults(fn=cmd_evaluate)
     an = sub.add_parser("analyze"); an.add_argument("--data", required=True); an.set_defaults(fn=cmd_analyze)
     d = sub.add_parser("demo"); d.add_argument("--out", default="data/demo"); d.set_defaults(fn=cmd_demo)

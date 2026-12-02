@@ -50,11 +50,14 @@ def result_path(data_dir: Path, model_name: str, condition: str) -> Path:
 
 
 def run(data_dir: Path, model_spec: str, condition: str = "image", limit: int | None = None,
-        workers: int = 4, max_tokens: int = 1024, log=print) -> Path:
+        workers: int = 4, max_tokens: int = 1024, sample: int | None = None, log=print) -> Path:
     data_dir = Path(data_dir)
     adapter = make_adapter(model_spec, max_tokens)
     tasks = load_tasks(data_dir)
     todo_all = tasks[:limit] if limit else tasks
+    if sample and sample < len(tasks):   # deterministic random subset covering all sizes/styles
+        keep = set(random.Random(0).sample([t["task_id"] for t in tasks], sample))
+        todo_all = [t for t in tasks if t["task_id"] in keep]
     out = result_path(data_dir, adapter.name, condition)
 
     done = set()

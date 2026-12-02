@@ -51,6 +51,15 @@ def load_results(data_dir: Path):
     return out
 
 
+def split_failed(results):
+    """API/network failures are not model answers: drop them from accuracy, but count them."""
+    ok, failed = {}, {}
+    for k, rows in results.items():
+        ok[k] = [r for r in rows if not r.get("error")]
+        failed[k] = len(rows) - len(ok[k])
+    return ok, failed
+
+
 def majority_baseline(tasks: list[dict]) -> float:
     by_q = defaultdict(list)
     for t in tasks:
@@ -135,7 +144,7 @@ def figures(results, models, outdir: Path):
 
 def report(data_dir: Path) -> Path:
     data_dir = Path(data_dir)
-    results = load_results(data_dir)
+    results, failed = split_failed(load_results(data_dir))
     models = sorted({m for m, c in results if c == "image"})
     if not models:
         raise SystemExit("no 'image' results found: run `evacbench evaluate` first")
@@ -151,6 +160,10 @@ def report(data_dir: Path) -> Path:
     # 1. overall + controls
     conds = ["image", "blank", "shuffled"]
     rows = [[m] + [fmt(results[(m, c)]) if (m, c) in results else "not run" for c in conds] for m in models]
+    fl = [f"{m} [{c}]: {n}" for (m, c), n in sorted(failed.items()) if n]
+    if fl:
+        L += ["> **Failed API calls (excluded from accuracy, NOT counted as wrong):** " + "; ".join(fl)
+              + ". Re-run `evaluate` to fill them in.", ""]
     L += ["## 1. Overall accuracy and controls", "",
           _table(["model", "real image", "blank image (control)", "shuffled image (control)"], rows), "",
           "Controls near chance show the questions cannot be answered without the *matching* image.", ""]
@@ -189,9 +202,6 @@ def report(data_dir: Path) -> Path:
     for m in models:
         tax = error_taxonomy(results[(m, "image")])
         L += [f"**{m}**", ""] + ([f"- {k}: {v}" for k, v in tax.items()] or ["- no errors"]) + [""]
-    api_err = {m: sum(1 for r in results[(m, "image")] if r.get("error")) for m in models}
-    if any(api_err.values()):
-        L += ["API failures (excluded from nothing; counted as wrong): " + ", ".join(f"{m}={n}" for m, n in api_err.items() if n), ""]
 
     figs = figures(results, models, data_dir / "results" / "figures")
     if figs:
