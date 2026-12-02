@@ -59,5 +59,48 @@ class Tests(unittest.TestCase):
         self.assertFalse(is_correct({"answer": 2}, None))
 
 
+
+class HarnessTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        import tempfile
+        cls.tmp = tempfile.TemporaryDirectory()
+        cls.d = Path(cls.tmp.name)
+        generate(cls.d, 1, seed=3, grid=factorial_grid(sizes=[3, 4], styles=["clean"]), log=lambda *_: None)
+
+    def test_oracle_scores_100_and_random_does_not(self):
+        from evacbench.evaluate import run
+        for kind, lo, hi in (("oracle", 1.0, 1.0), ("random", 0.0, 0.7)):
+            p = run(self.d, f"mock:{kind}", "image", workers=1, log=lambda *_: None)
+            rows = [json.loads(l) for l in p.read_text().splitlines()]
+            acc = sum(r["correct"] for r in rows) / len(rows)
+            self.assertTrue(lo <= acc <= hi, (kind, acc))
+
+    def test_resume_does_not_rerun_cached_tasks(self):
+        from evacbench.evaluate import run
+        p = run(self.d, "mock:oracle", "image", workers=1, log=lambda *_: None)
+        n = len(p.read_text().splitlines())
+        run(self.d, "mock:oracle", "image", workers=1, log=lambda *_: None)
+        self.assertEqual(n, len(p.read_text().splitlines()))
+
+    def test_blank_control_sends_white_image_and_shuffled_sends_other_plan(self):
+        import io
+        from PIL import Image
+        from evacbench.evaluate import _png_for, load_tasks
+        tasks = load_tasks(self.d)
+        t = tasks[0]
+        blank = Image.open(io.BytesIO(_png_for(t, self.d, "blank", tasks))).convert("L")
+        self.assertEqual(blank.getextrema(), (255, 255))
+        self.assertNotEqual(_png_for(t, self.d, "shuffled", tasks), _png_for(t, self.d, "image", tasks))
+
+    def test_wilson_interval_and_report(self):
+        from evacbench.analyze import report, wilson
+        lo, hi = wilson(50, 100)
+        self.assertTrue(0.40 < lo < 0.41 and 0.59 < hi < 0.60)
+        from evacbench.evaluate import run
+        run(self.d, "mock:degrading", "image", workers=1, log=lambda *_: None)
+        self.assertTrue(report(self.d).read_text().startswith("# EvacBench"))
+
+
 if __name__ == "__main__":
     unittest.main()

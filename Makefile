@@ -1,4 +1,4 @@
-.PHONY: install test demo full docker
+.PHONY: install test demo full eval docker
 install:
 	pip install -e .
 test:
@@ -10,5 +10,8 @@ full:            # 96 images / 384 tasks over the 32-cell factorial grid
 	python -m evacbench validate --data data/full
 	python -m evacbench mutate --data data/full --n 60
 	python -m evacbench stats --data data/full
+eval:            # usage: make eval MODEL=anthropic:<model-name>
+	python -m evacbench evaluate --data data/full --model $(MODEL) --conditions image,blank,shuffled
+	python -m evacbench analyze --data data/full
 docker:
 	docker build -t evacbench . && docker run --rm evacbench

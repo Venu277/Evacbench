@@ -4,5 +4,5 @@ WORKDIR /app
 COPY requirements.txt pyproject.toml ./
 COPY src ./src
 COPY tests ./tests
-RUN pip install --no-cache-dir -e .
+RUN pip install --no-cache-dir -e ".[plots]"
 CMD ["python", "-m", "evacbench", "demo", "--out", "data/demo"]

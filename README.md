@@ -47,6 +47,26 @@ legibility is covered by a font-size check and an ink-presence check, not a full
 (no rotation yet). 0 candidates were rejected on the shipped dataset, so the rejection path is exercised by the
 mutation tests rather than by organic failures.
 
+## Evaluating models
+```bash
+export ANTHROPIC_API_KEY=...   # and/or OPENAI_API_KEY, GEMINI_API_KEY (never commit keys)
+python -m evacbench evaluate --data data/full --model anthropic:<model-name> --limit 3     # smoke test first
+python -m evacbench evaluate --data data/full --model anthropic:<model-name> --conditions image,blank,shuffled
+python -m evacbench evaluate --data data/full --model openai:<model-name> --conditions image,blank,shuffled
+python -m evacbench analyze  --data data/full      # -> data/full/report.md + results/figures/*.png
+```
+* Results are cached per (model, condition) in `data/full/results/*.jsonl`; re-running only retries failed calls.
+* **Controls:** `blank` (white image) and `shuffled` (a different plan of the same size) should fall to chance --
+  that is the evidence the questions need the matching image. Baselines (random, majority-class) are in the report.
+* The report gives Wilson 95% CIs, accuracy by question type / size / style / topology / clutter / reasoning depth,
+  perception-vs-reasoning split and an error taxonomy (over/under-counting, wrong yes/no direction).
+* `mock:oracle|random|degrading` run offline to test the harness; **mock numbers are not findings** (the report
+  prints a warning when they are present). Delete `data/full/results/mock-*` before the final run.
+* Declare every model you evaluate, with its exact version string, in the technical write-up.
+* The vendor adapters use each API's documented REST format but have not been run against live endpoints by the
+  author of this scaffold: use `--limit 3` first. Temperature is left at API default for Anthropic/OpenAI
+  (some current models reject the parameter); Gemini uses temperature 0.
+
 ## Layout
 ```
 src/evacbench/  config layout render perturb solve questions validate mutation pipeline score cli

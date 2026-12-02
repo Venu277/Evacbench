@@ -9,5 +9,8 @@ description = "Synthetic floor-plan benchmark with independently verified answer
 requires-python = ">=3.10"
 dependencies = ["pillow>=10.1", "numpy>=1.26"]
 
+[project.optional-dependencies]
+plots = ["matplotlib>=3.7"]
+
 [tool.setuptools.packages.find]
 where = ["src"]
