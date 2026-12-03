@@ -75,3 +75,6 @@ data/full/      images/  tasks.jsonl  ground_truth/  manifest.json (sha256)  rej
 ```
 Task record: `task_id, image, qtype, question, answer, answer_type, hops, size, style, loops, clutter, ...`.
 Prompt = `questions.build_prompt(task)`; replies are scored with `score.parse_answer` / `score.is_correct`.
+
+## Results dashboard
+Offline viewer for the saved results (no API calls). Generate it with `python -m evacbench dashboard --data data/full`, then open `data/full/dashboard.html` in a browser. It must stay inside `data/full` so the images load.

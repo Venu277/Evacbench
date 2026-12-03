@@ -6,6 +6,7 @@ from pathlib import Path
 
 from . import mutation
 from . import analyze as _analyze
+from . import dashboard as _dashboard
 from . import evaluate as _evaluate
 from .config import CLUTTER, LOOPS, SIZES, STYLES, factorial_grid
 from .layout import Layout
@@ -62,6 +63,10 @@ def cmd_analyze(a):
     print("wrote", _analyze.report(Path(a.data)))
 
 
+def cmd_dashboard(a):
+    print("wrote", _dashboard.build(Path(a.data)))
+
+
 def cmd_demo(a):
     out = Path(a.out)
     print("== 1/4 generate ==")
@@ -97,6 +102,8 @@ def main(argv=None):
     e.add_argument("--sample", type=int, default=None, help="random subset of N tasks (good for control conditions)")
     e.set_defaults(fn=cmd_evaluate)
     an = sub.add_parser("analyze"); an.add_argument("--data", required=True); an.set_defaults(fn=cmd_analyze)
+    db = sub.add_parser("dashboard", help="build data/<dir>/dashboard.html (offline results viewer)")
+    db.add_argument("--data", required=True); db.set_defaults(fn=cmd_dashboard)
     d = sub.add_parser("demo"); d.add_argument("--out", default="data/demo"); d.set_defaults(fn=cmd_demo)
     a = p.parse_args(argv)
     a.fn(a)
