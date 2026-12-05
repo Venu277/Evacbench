@@ -430,3 +430,12 @@
 {"task_id": "img_0091_q4", "raw": "", "pred": null, "correct": false, "latency_s": 32.31, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
 {"task_id": "img_0094_q4", "raw": "", "pred": null, "correct": false, "latency_s": 32.77, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
 {"task_id": "img_0095_q1", "raw": "", "pred": null, "correct": false, "latency_s": 32.73, "error": "HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"}
+{"task_id": "img_0063_q2", "raw": "{\"answer\": 3}", "pred": 3, "correct": false, "latency_s": 8.05, "error": null}
+{"task_id": "img_0064_q1", "raw": "{\"answer\": 3}", "pred": 3, "correct": true, "latency_s": 1.72, "error": null}
+{"task_id": "img_0077_q2", "raw": "{\"answer\": 4}", "pred": 4, "correct": false, "latency_s": 2.37, "error": null}
+{"task_id": "img_0085_q4", "raw": "{\"answer\": 2}", "pred": 2, "correct": true, "latency_s": 3.53, "error": null}
+{"task_id": "img_0086_q2", "raw": "{\"answer\": 3}", "pred": 3, "correct": false, "latency_s": 5.42, "error": null}
+{"task_id": "img_0086_q3", "raw": "{\"answer\": \"yes\"}", "pred": "yes", "correct": true, "latency_s": 2.63, "error": null}
+{"task_id": "img_0091_q4", "raw": "{\"answer\": 2}", "pred": 2, "correct": true, "latency_s": 2.72, "error": null}
+{"task_id": "img_0094_q4", "raw": "{\"answer\": 2}", "pred": 2, "correct": false, "latency_s": 6.32, "error": null}
+{"task_id": "img_0095_q1", "raw": "{\"answer\": 2}", "pred": 2, "correct": true, "latency_s": 5.02, "error": null}
