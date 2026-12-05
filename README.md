@@ -78,3 +78,6 @@ Prompt = `questions.build_prompt(task)`; replies are scored with `score.parse_an
 
 ## Results dashboard
 Offline viewer for the saved results (no API calls). Generate it with `python -m evacbench dashboard --data data/full`, then open `data/full/dashboard.html` in a browser. It must stay inside `data/full` so the images load.
+
+## Results dashboard
+Offline viewer for the saved results (no API calls, no keys). Build it with `python -m evacbench dashboard --data data/full`, then open `data/full/dashboard.html` in a browser. It must stay inside `data/full` so the plan images load.
