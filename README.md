@@ -6,8 +6,7 @@
 
 <p align="center">
   A floor-plan benchmark with independently verified answers, for testing how well multimodal AI models read and reason over plans.<br>
-  Innodata AI Hackathon, Challenge 02 (Visual Task Factory). Team SpideyCat.
-</p>
+  Innodata AI Hackathon, Challenge 02 (Visual Task Factory). 
 
 EvacBench draws floor plans, asks questions about them, and computes every reference answer from the plan's own room graph, never from a model. Each task is then re-checked from its rendered pixels, and the tasks are used to measure where models succeed and fail.
 
