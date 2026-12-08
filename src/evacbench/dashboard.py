@@ -57,6 +57,7 @@ TEMPLATE = r"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta 
 body{margin:0;background:#fff;color:var(--ink);font:1rem/1.55 "Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}
 .w{max-width:86rem;margin:0 auto;padding:0 clamp(1rem,3vw,3rem) 5rem}
 .hero{max-width:46rem;margin:0 auto;text-align:center}.hero p{margin-left:auto;margin-right:auto}
+.top{margin:1.2rem 0 0;font-size:.875rem}.top a{color:var(--mut);text-decoration:none}.top a:hover{color:var(--ink)}
 .lg{text-align:center;margin:2rem 0 0;max-width:none}.lg img{width:clamp(96px,8rem,150px);height:auto}
 h1{font-size:clamp(1.7rem,2.4vw,2.5rem);line-height:1.15;margin:1rem 0 .7rem;letter-spacing:-.01em}
 h2{font-size:1.4rem;line-height:1.25;margin:0 0 .4rem}h3{font-size:1rem;margin:1.3rem 0 .1rem}
@@ -80,6 +81,7 @@ table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:.5rem .6
 details{margin:.5rem 0}summary{cursor:pointer;color:var(--mut);font-size:.875rem}pre{white-space:pre-wrap;font:inherit;font-size:.875rem;color:var(--mut);margin:.4rem 0}
 .a{display:grid;grid-template-columns:auto auto;gap:.15rem 1.6rem;justify-content:start;margin:.6rem 0}
 </style></head><body><div class="w">
+<p class="top"><a href="../../index.html">&lsaquo; Home</a></p>
 __LOGO__<div class="hero"><h1>How well do AI models read floor plans?</h1>
 <p class="lead">EvacBench draws floor plans, asks questions about them, and checks every answer against the plan itself. These are the saved results for each model we tested.</p>
 <p class="pick">Showing <select id="m" aria-label="Model"></select> on <select id="c" aria-label="Kind of images"></select></p>
